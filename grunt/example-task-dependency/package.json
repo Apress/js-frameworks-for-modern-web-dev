@@ -9,7 +9,7 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "glob": "4.3.5",
+    "glob": "14.0.6",
     "grunt": "0.4.5"
   }
 }
